@@ -15,8 +15,9 @@ difficult to work on, has bugs, and is missing features. Nunjucks
 hopes to be a robust, pure javascript, and easily extended port of
 jinja2.
 
-[Installation]
+'[[_TOC_]]
 
+<a name="installation"></a>
 ## Installation
 
 `npm install nunjucks`
