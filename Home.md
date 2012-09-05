@@ -106,6 +106,7 @@ The `FileSystemLoader` takes a path, so change it to wherever your
 templates live.
 
 ## How Nunjucks is Different from Jinja2
+<a name="how-nunjucks"></a>
 
 There are a few differences due to different semantics between
 javascript and Python or missing features. Items marked "todo" are
@@ -170,8 +171,8 @@ there. Depending on what features you use, you may need to make small
 tweaks. The biggest hurdle will be porting any custom filters or tags
 to javascript.
 
-Read the [[How Nunjucks is Different from Jinja2|title]] section for more
-information on how nunjucks differs from jinja2.
+Read the [How Nunjucks is Different from Jinja2](#how-nunjucks)
+section for more information on how nunjucks differs from jinja2.
 
 ## Status
 
