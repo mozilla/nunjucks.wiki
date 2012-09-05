@@ -170,7 +170,7 @@ there. Depending on what features you use, you may need to make small
 tweaks. The biggest hurdle will be porting any custom filters or tags
 to javascript.
 
-Read the [How Nunjucks is Different from Jinja2] section for more
+Read the [How Nunjucks is Different from Jinja2][How Nunjucks is Different from Jinja2] section for more
 information on how nunjucks differs from jinja2.
 
 ## Status
