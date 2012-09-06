@@ -17,7 +17,7 @@ about the `Environment` in
 The `Environment` constructor takes an optional list of
 [loaders](#loaders). You can pass a single loader or an array of
 loaders. Loaders specify how to load templates, whether its from the
-file system, a database, or a different source.
+file system, a database, or some other source.
 
 ```js
 var nunjucks = require('nunjucks');
