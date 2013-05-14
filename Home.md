@@ -4,7 +4,7 @@ It is a direct port of the Python-powered [jinja2] (http://jinja.pocoo.org/) tem
 
 It was born out of frustration with other javascript templating engines. The most popular ones either are ugly and don't abstract enough (EJS) or have too different of a syntax (Jade). The only other project like this is [jinjs] (https://github.com/ravelsoft/node-jinjs), which has been abandoned.
 
-[[_TOC_]]
+{:toc}
 
 ## Features
 
