@@ -1,4 +1,4 @@
-If you have created any interesting custom tags/extensions, list them here!
+If you have created any interesting plugins for Nunjucks, list them here!
 
 
 ## Extensions
