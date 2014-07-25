@@ -8,4 +8,4 @@ If you have created any interesting plugins for Nunjucks, list them here!
 
 ## Filters
 
-- [Date](https://github.com/techmsi/nunjucks-date): Easily add a `|date` filter to your environment. Uses Moment.js.
+- [Nunjucks Date](https://github.com/techmsi/nunjucks-date): Easily add a `|date` filter to your environment. Uses Moment.js.
