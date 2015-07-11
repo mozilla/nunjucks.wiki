@@ -5,6 +5,8 @@ If you have created any interesting plugins for Nunjucks, list them here!
 
 - [Nunjucks Append](https://github.com/faceleg/nunjucks-append): Allows one to define a tag that subviews can append content to. Handy for letting subviews add resources to the head or footer, for example.
 
+- [Nunjucks Eval](https://github.com/alexandrevicenzi/nunjucks-eval): Provides an `eval` tag to evaluate JavaScript, works similar to `set` tag.
+
 - [Nunjucks Markdown](https://github.com/zephraph/nunjucks-markdown): Provides a tag for adding markdown sections to templates. 
 
 ## Filters
