@@ -7,7 +7,9 @@ If you have created any interesting plugins for Nunjucks, list them here!
 
 - [Nunjucks Eval](https://github.com/alexandrevicenzi/nunjucks-eval): Provides an `eval` tag to evaluate JavaScript, works similar to `set` tag.
 
-- [Nunjucks Markdown](https://github.com/zephraph/nunjucks-markdown): Provides a tag for adding markdown sections to templates. 
+- [Nunjucks Markdown](https://github.com/zephraph/nunjucks-markdown): Provides a tag for adding markdown sections to templates.
+
+- [Nunjucks Capture](https://github.com/fffunction/nunjucks-capture): Provides the capture tag from Liquid.
 
 ## Filters
 
