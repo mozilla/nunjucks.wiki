@@ -14,3 +14,7 @@ If you have created any interesting plugins for Nunjucks, list them here!
 ## Filters
 
 - [Nunjucks Date](https://github.com/techmsi/nunjucks-date): Easily add a `|date` filter to your environment. Uses Moment.js.
+
+## Loaders
+
+- [Nunjucks Minify Loaders](https://github.com/men232/nunjucks-minify-loaders): Minify template by HTML minifier.
