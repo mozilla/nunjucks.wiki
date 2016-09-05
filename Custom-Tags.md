@@ -11,6 +11,8 @@ If you have created any interesting plugins for Nunjucks, list them here!
 
 - [Nunjucks Capture](https://github.com/fffunction/nunjucks-capture): Provides the capture tag from Liquid.
 
+- [Nunjucks Widgets](https://github.com/harish2704/nunjucks-widgets): Provides custom tags which helps to manage  reusable widgets 
+
 ## Filters
 
 - [Nunjucks Date](https://github.com/techmsi/nunjucks-date): Easily add a `|date` filter to your environment. Uses Moment.js.
